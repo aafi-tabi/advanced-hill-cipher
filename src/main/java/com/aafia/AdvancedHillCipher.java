@@ -53,11 +53,11 @@ public class AdvancedHillCipher {
     }
 
     public static String encrypt(String plaintext, String key) {
-        int [][] A = KeyGenerator.buildKey(key);
-        byte [] bytes = plaintext.getBytes(StandardCharsets.UTF_8);
-        int [] padded = pad(bytes);
-        int [] encrypted = processBlocks(padded, A);
-        byte [] out = new byte[encrypted.length];
+        int [][] a = KeyGenerator.buildKey(key);
+        byte []bytes = plaintext.getBytes(StandardCharsets.UTF_8);
+        int []padded = pad(bytes);
+        int []encrypted = processBlocks(padded, a);
+        byte []out = new byte[encrypted.length];
 
         for (int i = 0; i < encrypted.length; i++) {
             out[i] = (byte) encrypted[i];

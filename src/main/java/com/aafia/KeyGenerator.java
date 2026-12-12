@@ -20,7 +20,7 @@ public class KeyGenerator {
         if(password == null ||  password.length() != 5){
             throw new IllegalArgumentException("INVALID PASSWORD, password must be 5 characters long");
         }
-        byte [] ascii = password.getBytes(StandardCharsets.UTF_8);
+        byte []ascii = password.getBytes(StandardCharsets.UTF_8);
 
         for (int i = 0; i < ascii.length; i++) {        //for characters like é or €
             if (ascii[i] < 0) {
